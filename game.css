@@ -1,0 +1,97 @@
+body {
+	background: #041929 ;
+	font-family:'Open Sans',sans-serif;
+	margin: 0 ;
+}
+
+.game {
+	text-align: center ;
+}
+.main-headin {
+	color: #4826A3 ;
+	font-size: 120px ;
+}
+
+.town-preview {
+	width: 800px ;
+	transform:scale(1.05);
+    box-shadow:0 0 20px blue;
+	 
+}
+
+.aks-main {
+	width: 250px ;
+	 transform:scale(1.05);
+    box-shadow:0 0 20px blue;
+}
+
+
+.section-main {
+	display: flex ;
+	margin: 75px auto ;
+	width: 750px ;
+
+}
+
+.mohammad-hosein {
+	color: #B8B2FF ;
+	font-size: 70px ;
+	 transform:scale(1.05);
+    box-shadow:0 0 20px purple;
+}
+
+.div-main {
+	margin-left: 30px ;
+}
+
+.mohammad-fatehi {
+	font-size: 50px ;
+	color: #9FD2FF ;
+	
+}
+.nasim-nasim {
+color: #FFFDFD ;
+padding-left: 20px ;
+}
+
+.store-name {
+	margin-bottom: 20px ;
+}
+
+.ali-fatehi {
+font-size: 25px ;	
+color: #9D85FF ;
+}
+.mohammad-hos {
+	color: #B8B2FF ;
+	font-size: 75px ;
+	 transform:scale(1.05);
+    box-shadow:0 0 20px blue;
+    text-align: center ;
+}
+.mohammad-ho {
+	color: #B8B2FF ;
+	font-size: 75px ;
+	 transform:scale(1.05);
+    box-shadow:0 0 20px purple;
+    text-align: center ;
+}
+.footer-maket {
+background-color: #141E63 ;
+padding: 1px ;
+text-align: center ;
+}
+
+.class-my {
+font-size: 15px ;
+color: #ffffff ;
+
+}
+
+.mohammad-mf {
+	width: 50px;
+
+}
+.nasim-mohammad {
+	width: 60px;
+}
